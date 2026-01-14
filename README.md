@@ -1,2 +1,2 @@
 # VibeCode-1
-Vibe coded a website for a marketer.
+A vibe-coded personal AI assistant with a mixture of different feature like text, image, video, audio and more other features with a combination of a great UI. 
